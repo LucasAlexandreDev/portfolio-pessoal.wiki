@@ -48,3 +48,8 @@ O Projeto será composto por:
 
 Em suma desse produto final, vai ser utilizado como ferramenta de apresentação profissional para recrutadores (RH) das empresas de Tecnologia, para demonstrar a consolidação dos conhecimentos de Full Stack. Especialmente nesse projeto em Desenvolvimento Web e Gestão de projetos 
 
+---
+
+## 3. Justificativa
+
+Atualmente no mercado de Desenvovimento de Sistema, a ausência de um portfólio profissional representa praticamente uma barreira referente a vaga de emprego. Esse projeto aplica conceitos de Gestão de projetos, planejamento de riscos, documentação, organização e desenvolvimento Web, para cirar um projeto de carreira, que irá possuir uma alta visibilidade, ao demonstrar além do conhecimento teórico, mas sim as competências: técnicas, proatividade e capacidade de resolver problemas. Isso gera uma prova concreta de habilidades e destaque no processo seletivo.
