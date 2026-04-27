@@ -6,7 +6,7 @@
   <thead>
     <tr>
       <th>Data</th>
-      <th>Autor(es)</th>
+      <th>Autor</th>
       <th>Descrição</th>
       <th>Versão</th>
     </tr>
@@ -21,3 +21,16 @@
       </tr>
   </tbody>
 </table>
+
+---
+
+## 1. Informações Iniciais
+- **Nome do Projeto:** Portfólio Profissional Web
+- **Data de Início:** 2026-04-27
+- **Data de Término:** 2026-04-04
+- **Sponsor:** SENAI Jandira
+- **Stakeholders (Avaliadora):** [Yuri Komuta](https://github.com/yurikomuta)
+- **Desenvolvedor:** [Lucas Alexandre da Silva](https://github.com/LucasAlexandreDev)
+- **Gerente do Projeto:** [Lucas Alexandre da Silva](https://github.com/LucasAlexandreDev)
+- **Tipo do Projeto:** Integração Acadêmica (Gestão de Projetos + Front-End)
+
