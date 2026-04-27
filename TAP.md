@@ -34,3 +34,17 @@
 - **Gerente do Projeto:** [Lucas Alexandre da Silva](https://github.com/LucasAlexandreDev)
 - **Tipo do Projeto:** Integração Acadêmica (Gestão de Projetos + Front-End)
 
+---
+
+## 2. Resumo Execultivo
+
+O Projeto consiste no desenvolvimento de um portfólio profissional Web, com o objetivo de apresentar as competências técnicas, pessoais, projetos desenvolvidos e meios de contatos.
+
+O Projeto será composto por:
+
+- **Documentação (TAP)**
+- **Protótipo de baixa, média e alta fidelidade (Figma)**
+- **Aplicação Front End (Página Web)**
+
+Em suma desse produto final, vai ser utilizado como ferramenta de apresentação profissional para recrutadores (RH) das empresas de Tecnologia, para demonstrar a consolidação dos conhecimentos de Full Stack. Especialmente nesse projeto em Desenvolvimento Web e Gestão de projetos 
+
