@@ -181,3 +181,36 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 | Sponsor Técnico | Render | Plataforma de hospedagem e disponibilidade pública da aplicação | [Render](https://render.com/) |
 | Sponsor Técnico | Figma | Plataforma de prototipagem de baixa, média e alta fidelidade | [Figma](https://www.figma.com/) |
 
+---
+
+## 7. Premissas e Restrições
+
+### 7.1 Premissas
+
+| Categoria | Premissa |
+|----------|----------|
+| Desenvolvimento | O projeto utilizará tecnologias Front-End modernas (HTML, CSS e JS) |
+| Gestão | A documentação seguirá práticas acadêmicas e de gestão de projetos|
+| Ferramentas | Serão utilizadas ferramentas gratuitas ou acessíveis |
+| Infraestrutura | Plataformas gratuitas serão utilizadas para a realização total do projeto|
+| Prazo | O cronograma será suficiente para execução do projeto |
+| Equipe | Um único desenvolvedor vai realizar o projeto |
+| Portfólio | O sistema vai possuir finalidade profissional e demonstrativa |
+| Design | A interface será moderna e responsiva |
+| Publicação | O deploy será realizado em plataformas gratuitas |
+| Evolução | O projeto poderá receber melhorias futuras |
+
+### 7.2 Restrições
+
+| Categoria | Restrição |
+|----------|-----------|
+| Escopo | Não haverá desenvolvimento Back-End |
+| Banco de Dados | Não será utilizado banco de dados |
+| Integrações | APIs externas não farão parte do escopo principal |
+| Recursos Financeiros | Serão utilizadas apenas ferramentas gratuitas ou de baixo custo |
+| Prazo | O projeto seguirá cronograma de uma semana |
+| Equipe | Haverá apenas um desenvolvedor principal |
+| Infraestrutura | O deploy dependerá de plataformas gratuitas |
+| Objetivo | O sistema será institucional e demonstrativo |
+| Domínio | Não haverá domínio próprio |
+| Segurança | Não incluirá autenticação de usuário ou dados sensíveis |
