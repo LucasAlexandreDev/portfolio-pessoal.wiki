@@ -160,7 +160,12 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 - RNF12 - **Funcionalidade:** O produto final deve transmitir identidade profissional, credibilidade técnica e fortalecimento da marca pessoal para fins de oportunidades de recrutamento na área de tecnologia
 
+---
 
+## 6. Equipe
 
+| Nome               | Cargo       | Repositório |
+|--------------------|------------|------------|
+| Lucas Alexandre    | Full Stack | [GitHub](https://github.com/LucasAlexandreDev) |
 
 
