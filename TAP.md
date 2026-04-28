@@ -162,12 +162,22 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 ---
 
-## 6. Equipe
+## 6. Estrutura Organizacional do Projeto
+
+### 6.1 Equipe
 
 | Papel | Responsável | Descrição | Perfil |
 |------|-------------|-----------|--------|
-| Sponsor / Patrocinador | SENAI Jandira | Instituição Acadêmica responsável pelo suporte educacional e tecnológico | [LinkedIn](https://www.linkedin.com/school/senaisp-jandira/posts/?feedView=all) |
 | Stakeholder / Avaliadora | Yuri Komuta | Orientação, supervisão e validação acadêmica do projeto | [GitHub](https://github.com/yuriKomuta) |
 | Gerente de Projeto | Lucas Alexandre da Silva | Planejamento, gestão, documentação e execução do projeto | [GitHub](https://github.com/LucasAlexandreDev) |
 | Desenvolvedor Full Stack | Lucas Alexandre da Silva | Desenvolvimento Front-End, versionamento e deploy da aplicação | [GitHub](https://github.com/LucasAlexandreDev) |
+
+### 6.2 Sponsors / Patrocinadores
+
+| Tipo | Responsável | Descrição | Perfil |
+|------|-------------|-----------|--------|
+| Sponsor Institucional | SENAI Jandira | Instituição Acadêmica responsável pelo suporte educacional e tecnológico | [LinkedIn](https://www.linkedin.com/feed/) |
+| Sponsor Técnico | GitHub | Plataforma de versionamento, documentação, wiki, issues e deploy | [GitHub](https://github.com/) |
+| Sponsor Técnico | Render | Plataforma de hospedagem e disponibilidade pública da aplicação | [Render](https://render.com/) |
+| Sponsor Técnico | Figma | Plataforma de prototipagem de baixa, média e alta fidelidade | [Figma](https://www.figma.com/) |
 
