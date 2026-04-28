@@ -101,8 +101,64 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 |------|------|----|
 | Documentação | TAP | Formalização do planeamento e regras de negócio |
 | Designer| Protótipo | Definição de layout, fluxos de navegação e componentes |
-| Desenvolvimento | Front End | Implementação em HTML/CSS/JS |
+| Desenvolvimento | Front End | Implementação em HTML, CSS, JavaScript |
 | Deploy | Publicação Web| Publicação via GitHub Pages e Render |
+
+---
+
+## 5. Principais Requisitos
+
+### 5.1 Requisitos Funcionais (RF)
+
+- RF01: O sistema deve exibir um cabeçalho principal contendo nome completo, mensagem de boas-vindas, área profissional e descrição resumida
+
+- RF02: O sistema deve possuir uma seção dedicada à exibição das stacks técnicas, habilidades e competências do desenvolvedor
+
+- RF03: O sistema deve apresentar uma seção de projetos desenvolvidos, incluindo websites, APIs e demais aplicações relevantes
+
+- RF04: Cada projeto apresentado deve conter título, descrição, tecnologias utilizadas e links para repositórios ou demonstrações
+
+- RF05: O sistema deve apresentar uma seção contendo experiências profissionais, cursos extracurriculares e formação acadêmica
+
+- RF06: O sistema deve disponibilizar informações de contato no rodapé, incluindo e-mail e celular
+
+- RF07: O sistema deve integrar links externos para plataformas profissionais, como GitHub e LinkedIn
+
+- RF08: O sistema deve possuir navegação estruturada entre as seções principais da página
+
+- RF09: O projeto deve possuir documentação por meio da TAP, hospedada na Wiki do GitHub
+
+- RF10: O projeto deve conter milestones, issues e versionamento organizado para acompanhamento do desenvolvimento
+
+- RF11: O sistema deve possuir deploy funcional utilizando GitHub Pages e Render
+
+- RF12: O sistema deve apresentar protótipos de baixa, média e alta fidelidade desenvolvidos no Figma
+
+### 5.2 Requisitos Não Funcionais (RNF)
+
+- RNF01: O sistema deve ser totalmente responsivo, garantindo compatibilidade com os dispositivos desktop, tablet e mobile
+
+- RNF02: O sistema deve possuir interface moderna, profissional e visualmente organizada
+
+- RNF03: O carregamento da aplicação deve ocorrer em tempo inferior a 5 segundos
+
+- RNF04: O sistema deve seguir boas práticas de usabilidade (UX/UI), proporcionando navegação intuitiva e simples
+
+- RNF05: O sistema deve possuir estrutura de código modularizada, organizada e de fácil manutenção
+
+- RNF06: O projeto deve seguir padrões de versionamento com Git/GitHub, utilizando commits padronizados e branches
+
+- RNF07: O sistema deve ser compatível com os principais navegadores, incluindo Chrome, Edge e Firefox
+
+- RNF08: O sistema deve adotar práticas básicas de SEO para melhor visibilidade profissional da página web
+
+- RNF09: O sistema deve seguir princípios de acessibilidade, incluindo contraste visual adequado e organização estrutural
+
+- RNF10: O projeto deve garantir disponibilidade pública por meio de hospedagem online da Render
+
+- RNF11: Toda a documentação e organização do projeto devem seguir práticas de Gestão de Projetos
+
+- RNF12: O produto final deve transmitir identidade profissional, credibilidade técnica e fortalecimento da marca pessoal para fins de oportunidades de recrutamento na área de tecnologia
 
 
 
