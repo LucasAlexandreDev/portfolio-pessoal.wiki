@@ -164,8 +164,10 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 ## 6. Equipe
 
-| Nome               | Cargo       | Repositório |
-|--------------------|------------|------------|
-| Lucas Alexandre    | Full Stack | [GitHub](https://github.com/LucasAlexandreDev) |
-
+| Papel | Responsável | Descrição | Perfil |
+|------|-------------|-----------|--------|
+| Sponsor / Patrocinador | SENAI Jandira | Instituição Acadêmica responsável pelo suporte educacional e tecnológico | [LinkedIn](https://www.linkedin.com/school/senaisp-jandira/posts/?feedView=all) |
+| Stakeholder / Avaliadora | Yuri Komuta | Orientação, supervisão e validação acadêmica do projeto | [GitHub](https://github.com/yuriKomuta) |
+| Gerente de Projeto | Lucas Alexandre da Silva | Planejamento, gestão, documentação e execução do projeto | [GitHub](https://github.com/LucasAlexandreDev) |
+| Desenvolvedor Full Stack | Lucas Alexandre da Silva | Desenvolvimento Front-End, versionamento e deploy da aplicação | [GitHub](https://github.com/LucasAlexandreDev) |
 
