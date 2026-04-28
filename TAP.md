@@ -136,29 +136,29 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 ### 5.2 Requisitos Não Funcionais (RNF)
 
-- RNF01: O sistema deve ser totalmente responsivo, garantindo compatibilidade com os dispositivos desktop, tablet e mobile
+- RNF01 - **Portabilidade:** O sistema deve ser totalmente responsivo, garantindo compatibilidade com os dispositivos desktop, tablet e mobile
 
-- RNF02: O sistema deve possuir interface moderna, profissional e visualmente organizada
+- RNF02 - **Usabilidade:** O sistema deve possuir interface moderna, profissional e visualmente organizada
 
-- RNF03: O carregamento da aplicação deve ocorrer em tempo inferior a 5 segundos
+- RNF03 - **Eficiência:** O carregamento da aplicação deve ocorrer em tempo inferior a 5 segundos
 
-- RNF04: O sistema deve seguir boas práticas de usabilidade (UX/UI), proporcionando navegação intuitiva e simples
+- RNF04 - **Usabilidade:** O sistema deve seguir boas práticas de usabilidade (UX/UI), proporcionando navegação intuitiva e simples
 
-- RNF05: O sistema deve possuir estrutura de código modularizada, organizada e de fácil manutenção
+- RNF05 - **Manutenibilidade:** O sistema deve possuir estrutura de código modularizada, organizada e de fácil manutenção
 
-- RNF06: O projeto deve seguir padrões de versionamento com Git/GitHub, utilizando commits padronizados e branches
+- RNF06 - **Confiabilidade:** O projeto deve seguir padrões de versionamento com Git/GitHub, utilizando commits padronizados e branches
 
-- RNF07: O sistema deve ser compatível com os principais navegadores, incluindo Chrome, Edge e Firefox
+- RNF07 - **Portabilidade:** O sistema deve ser compatível com os principais navegadores, incluindo Chrome, Edge e Firefox
 
-- RNF08: O sistema deve adotar práticas básicas de SEO para melhor visibilidade profissional da página web
+- RNF08 - **Funcionalidade:** O sistema deve adotar práticas básicas de SEO para melhor visibilidade profissional da página web
 
-- RNF09: O sistema deve seguir princípios de acessibilidade, incluindo contraste visual adequado e organização estrutural
+- RNF09 - **Usabilidade:** O sistema deve seguir princípios de acessibilidade, incluindo contraste visual adequado e organização estrutural
 
-- RNF10: O projeto deve garantir disponibilidade pública por meio de hospedagem online da Render
+- RNF10 - **Confiabilidade:** O projeto deve garantir disponibilidade pública por meio de hospedagem online da Render
 
-- RNF11: Toda a documentação e organização do projeto devem seguir práticas de Gestão de Projetos
+- RNF11 - **Manutenibilidade:** Toda a documentação e organização do projeto devem seguir práticas de Gestão de Projetos
 
-- RNF12: O produto final deve transmitir identidade profissional, credibilidade técnica e fortalecimento da marca pessoal para fins de oportunidades de recrutamento na área de tecnologia
+- RNF12 - **Funcionalidade:** O produto final deve transmitir identidade profissional, credibilidade técnica e fortalecimento da marca pessoal para fins de oportunidades de recrutamento na área de tecnologia
 
 
 
