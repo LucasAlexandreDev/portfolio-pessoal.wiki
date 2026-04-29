@@ -247,3 +247,25 @@ Atrasos no cronograma devido ao prazo reduzido de uma semana
 Indisponibilidade, sobrecarga ou limitações do desenvolvedor principal
 
 **Plano B:** Reorganização das tarefas e foco nas funcionalidades prioritárias
+
+---
+
+## 10. Ações de Mitigação
+
+### 10.1 **Mitigação de Risco Técnico**
+
+- Utilizar tecnologias já dominadas pelo desenvolvedor
+- Manter estrutura de código modular e organizada
+- Realizar testes contínuos durante o desenvolvimento
+
+### 10.2 **Mitigação de Risco de Prazo**
+
+- Definir cronograma objetivo com prioridades claras
+- Focar inicialmente nas funcionalidades essenciais
+- Monitorar diariamente o progresso das entregas
+
+### 10.3 **Mitigação de Risco de Recursos**
+
+- Organizar rotina de desenvolvimento para evitar sobrecarga
+- Documentar etapas e decisões do projeto continuamente
+- Priorizar atividades críticas em períodos de maior produtividade
