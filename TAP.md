@@ -214,3 +214,14 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 | Objetivo | O sistema será institucional e demonstrativo |
 | Domínio | Não haverá domínio próprio |
 | Segurança | Não incluirá autenticação de usuário ou dados sensíveis |
+
+---
+
+## 8. Milestones / Marcos do Projeto
+
+| Milestone | Descrição | Entrega Principal | Dia Estimado |
+|----------|-----------|----------------------|-----------|
+| Milestone 1 - Planejamento e Gestão | Definição do escopo, requisitos, TAP, cronograma, Wiki e organização do projeto | Documentação e gestão estruturadas | 2026-04-28 |
+| Milestone 2 - Prototipagem | Desenvolvimento dos protótipos de baixa, média e alta fidelidade para definição estrutural e visual | Protótipos validados | 2026-04-30 |
+| Milestone 3 - Desenvolvimento Front End | Implementação da aplicação web com estrutura modular, responsividade e boas práticas | Sistema funcional | 2026-04-02 | 
+| Milestone 4 - Testes e Publicação | Validação final, correções, deploy e entrega oficial do projeto | Projeto publicado e finalizado | 2026-04-03 |
