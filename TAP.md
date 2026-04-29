@@ -225,3 +225,25 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 | Milestone 2 - Prototipagem | Desenvolvimento dos protótipos de baixa, média e alta fidelidade para definição estrutural e visual | Protótipos validados | 2026-04-30 |
 | Milestone 3 - Desenvolvimento Front End | Implementação da aplicação web com estrutura modular, responsividade e boas práticas | Sistema funcional | 2026-04-02 | 
 | Milestone 4 - Testes e Publicação | Validação final, correções, deploy e entrega oficial do projeto | Projeto publicado e finalizado | 2026-04-03 |
+
+---
+
+## 9. Principais Riscos
+
+### 9.1 **Risco Técnico**
+
+Possíveis dificuldades no desenvolvimento Front-End, responsividade ou deploy da aplicação
+
+**Plano B:** Simplificação de funcionalidades e utilização de alternativas técnicas viáveis
+
+### 9.2 **Risco de Prazo**
+
+Atrasos no cronograma devido ao prazo reduzido de uma semana
+
+**Plano B:** Priorização das entregas essenciais e redução de escopo secundário
+
+### 9.3 **Risco de Recursos**
+
+Indisponibilidade, sobrecarga ou limitações do desenvolvedor principal
+
+**Plano B:** Reorganização das tarefas e foco nas funcionalidades prioritárias
