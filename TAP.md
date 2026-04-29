@@ -269,3 +269,41 @@ Indisponibilidade, sobrecarga ou limitações do desenvolvedor principal
 - Organizar rotina de desenvolvimento para evitar sobrecarga
 - Documentar etapas e decisões do projeto continuamente
 - Priorizar atividades críticas em períodos de maior produtividade
+
+---
+
+## 11 Fluxo de Caixa do Projeto (Investimento e Custo)
+
+### 11.1 Cálculo Proporcional da Mão de Obra
+
+**Salário base mensal estimado:** 
+
+- R$ 1.000,00
+
+**Salário proporcional semanal:**
+
+- R$ 250,00 = R$ 1.000,00 ÷ 4 semanas
+
+**Carga horária semanal:**
+
+- 15 horas = 3 horas × 5 dias
+
+**Valor por hora:**
+
+- R$ 16,67 = R$ 250,00 ÷ 15 horas
+
+**Custo direto da mão de obra no projeto:**
+
+- R$ 250,05 = 15 horas × R$ 16,67
+
+### 11.2 Investimentos Operacionais
+
+| Categoria | Descrição | Valor Estimado |
+|----------|-----------|----------------|
+| Mão de Obra | Desenvolvedor Full Stack (15 horas de desenvolvimento) | R$ 250,05 |
+| Internet / Energia | Custos operacionais proporcionais ao período do projeto | R$ 35,00 |
+| Ferramentas | GitHub, Figma e Render (plataformas gratuitas) | R$ 0,00 |
+| Equipamentos | Utilização de computador próprio | R$ 0,00 |
+| Subtotal | Soma dos custos operacionais diretos | R$ 285,05 |
+| Contingência (20%) | Reserva financeira para ajustes, riscos e imprevistos | R$ 57,01 |
+| **Investimento Total Previsto** | Valor total estimado para execução completa do projeto | **R$ 342,06** |
