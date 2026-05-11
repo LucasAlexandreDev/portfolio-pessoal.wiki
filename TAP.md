@@ -14,11 +14,16 @@
   <tbody>
     <tr>
       <td>27/04/2026</td>
-      <td><a href="https://github.com/LucasAlexandreDev" target="_blank">Lucas Alexandre</a><br>   
+      <td><a href="https://github.com/LucasAlexandreDev" target="_blank">Lucas Alexandre</a><br></td>
       <td>Criação documento no github</td>
-      <td>
-      1.0  
-      </tr>
+      <td>1.0</td>
+    </tr>
+    <tr>
+      <td>11/05/2026</td>
+      <td><a href="https://github.com/LucasAlexandreDev" target="_blank">Lucas Alexandre</a><br></td>
+      <td>Alteração dos Marcos, Fluxo de Caixa e Liguagem utilizada</td>
+      <td>1.1</td>
+    </tr>
   </tbody>
 </table>
 
@@ -27,7 +32,7 @@
 ## 1. Informações Iniciais
 - **Nome do Projeto:** Portfólio Profissional Web
 - **Data de Início:** 2026-04-27
-- **Data de Término:** 2026-04-04
+- **Data de Término:** 2026-05-11
 - **Sponsor:** SENAI Jandira
 - **Stakeholders (Avaliadora):** [Yuri Komuta](https://github.com/yurikomuta)
 - **Desenvolvedor:** [Lucas Alexandre da Silva](https://github.com/LucasAlexandreDev)
@@ -64,7 +69,7 @@ Desenvolver uma aplicação web responsiva que represente a identidade profissio
 
 ### 4.2 Objetivo 
 
-Desenvolver e publicar um portfólio web reponsivo em 7 dias, contendo pelo menos 5 Módulos:
+Desenvolver e publicar um portfólio web reponsivo em 14 dias, contendo pelo menos 5 Módulos:
 
 - 1 Módulo : Header - (Nome, Welcome, Job, Descrição Rápida)
 - 2 Módulo : Seção 1 - Stacks Técnicas / Habilidades
@@ -91,7 +96,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 |------------|----------|
 | TAP do projeto| Back-End |
 | Protótipo de Baixa, Média e Alta fidelidade (Figma)| Banco de Dados|
-| Desenvolvimento Front-End (HTML, CSS, JavaScript)| Integrações com APIs externas|
+| Desenvolvimento Front-End (HTML, Tailwindcss, JavaScript)| Integrações com APIs externas|
 | Versionamento com Git/GitHub| Sistemas de Autenticação|
 | Hospedagem no Render | Domínio Próprio | 
 
@@ -101,7 +106,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 |------|------|----|
 | Documentação | TAP | Formalização do planeamento e regras de negócio |
 | Designer| Protótipo | Definição de layout, fluxos de navegação e componentes |
-| Desenvolvimento | Front End | Implementação em HTML, CSS, JavaScript |
+| Desenvolvimento | Front End | Implementação em HTML, Tailwindcss, JavaScript |
 | Deploy | Publicação Web| Publicação via GitHub Pages e Render |
 
 ---
@@ -189,7 +194,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 | Categoria | Premissa |
 |----------|----------|
-| Desenvolvimento | O projeto utilizará tecnologias Front-End modernas (HTML, CSS e JS) |
+| Desenvolvimento | O projeto utilizará tecnologias Front-End modernas (HTML, Tailwindcss e Javascript) |
 | Gestão | A documentação seguirá práticas acadêmicas e de gestão de projetos|
 | Ferramentas | Serão utilizadas ferramentas gratuitas ou acessíveis |
 | Infraestrutura | Plataformas gratuitas serão utilizadas para a realização total do projeto|
@@ -221,10 +226,10 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 | Milestone | Descrição | Entrega Principal | Dia Estimado |
 |----------|-----------|----------------------|-----------|
-| Milestone 1 - Planejamento e Gestão | Definição do escopo, requisitos, TAP, cronograma, Wiki e organização do projeto | Documentação e gestão estruturadas | 2026-04-28 |
-| Milestone 2 - Prototipagem | Desenvolvimento dos protótipos de baixa, média e alta fidelidade para definição estrutural e visual | Protótipos validados | 2026-04-30 |
-| Milestone 3 - Desenvolvimento Front End | Implementação da aplicação web com estrutura modular, responsividade e boas práticas | Sistema funcional | 2026-04-02 | 
-| Milestone 4 - Testes e Publicação | Validação final, correções, deploy e entrega oficial do projeto | Projeto publicado e finalizado | 2026-04-03 |
+| Milestone 1 - Planejamento e Gestão | Definição do escopo, requisitos, TAP, cronograma, Wiki e organização do projeto | Documentação e gestão estruturadas | 2026-04-08 |
+| Milestone 2 - Prototipagem | Desenvolvimento dos protótipos de baixa, média e alta fidelidade para definição estrutural e visual | Protótipos validados | 2026-04-09 |
+| Milestone 3 - Desenvolvimento Front End | Implementação da aplicação web com estrutura modular, responsividade e boas práticas | Sistema funcional | 2026-04-10 | 
+| Milestone 4 - Testes e Publicação | Validação final, correções, deploy e entrega oficial do projeto | Projeto publicado e finalizado | 2026-04-11 |
 
 ---
 
@@ -272,7 +277,7 @@ Indisponibilidade, sobrecarga ou limitações do desenvolvedor principal
 
 ---
 
-## 11 Fluxo de Caixa do Projeto (Investimento e Custo)
+## 11 Fluxo de Caixa (Investimento e Custo)
 
 ### 11.1 Cálculo Proporcional da Mão de Obra
 
@@ -280,33 +285,33 @@ Indisponibilidade, sobrecarga ou limitações do desenvolvedor principal
 
 - R$ 1.000,00
 
-**Salário proporcional semanal:**
+**Salário proporcional quinzenal (14 dias):**
 
-- R$ 250,00 = R$ 1.000,00 ÷ 4 semanas
+- R$ 500,00 = R$ 1.000,00 ÷ 2 quinzenas
 
-**Carga horária semanal:**
+**Carga horária quinzenal:**
 
-- 15 horas = 3 horas × 5 dias
+- 30 horas = 3 horas × 5 dias × 2 semanas
 
 **Valor por hora:**
 
-- R$ 16,67 = R$ 250,00 ÷ 15 horas
+- R$ 16,67 = R$ 500,00 ÷ 30 horas
 
 **Custo direto da mão de obra no projeto:**
 
-- R$ 250,05 = 15 horas × R$ 16,67
+- R$ 500,10 = 30 horas × R$ 16,67
 
 ### 11.2 Investimentos Operacionais
 
 | Categoria | Descrição | Valor Estimado |
 |----------|-----------|----------------|
-| Mão de Obra | Desenvolvedor Full Stack (15 horas de desenvolvimento) | R$ 250,05 |
-| Internet / Energia | Custos operacionais proporcionais ao período do projeto | R$ 35,00 |
+| Mão de Obra | Desenvolvedor Full Stack (30 horas de desenvolvimento) | R$ 500,10 |
+| Internet / Energia | Custos operacionais proporcionais ao período do projeto | R$ 70,00 |
 | Ferramentas | GitHub, Figma e Render (plataformas gratuitas) | R$ 0,00 |
 | Equipamentos | Utilização de computador próprio | R$ 0,00 |
-| Subtotal | Soma dos custos operacionais diretos | R$ 285,05 |
-| Contingência (20%) | Reserva financeira para ajustes, riscos e imprevistos | R$ 57,01 |
-| **Investimento Total Previsto** | Valor total estimado para execução completa do projeto | **R$ 342,06** |
+| Subtotal | Soma dos custos operacionais diretos | R$ 570,10 |
+| Contingência (20%) | Reserva financeira para ajustes, riscos e imprevistos | R$ 114,02 |
+| **Investimento Total Previsto** | Valor total estimado para execução completa do projeto | **R$ 684,12** |
 
 ---
 
