@@ -96,7 +96,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 |------------|----------|
 | TAP do projeto| Back-End |
 | Protótipo de Baixa, Média e Alta fidelidade (Figma)| Banco de Dados|
-| Desenvolvimento Front-End (HTML, Tailwindcss, JavaScript)| Integrações com APIs externas|
+| Desenvolvimento Front-End (HTML e Tailwindcss)| Integrações com APIs externas|
 | Versionamento com Git/GitHub| Sistemas de Autenticação|
 | Hospedagem no Render | Domínio Próprio | 
 
@@ -106,7 +106,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 |------|------|----|
 | Documentação | TAP | Formalização do planeamento e regras de negócio |
 | Designer| Protótipo | Definição de layout, fluxos de navegação e componentes |
-| Desenvolvimento | Front End | Implementação em HTML, Tailwindcss, JavaScript |
+| Desenvolvimento | Front End | Implementação em HTML e Tailwindcss |
 | Deploy | Publicação Web| Publicação via GitHub Pages e Render |
 
 ---
@@ -194,7 +194,7 @@ Ao final do desenvolvimento, espera-se entregar uma aplicação funcional valida
 
 | Categoria | Premissa |
 |----------|----------|
-| Desenvolvimento | O projeto utilizará tecnologias Front-End modernas (HTML, Tailwindcss e Javascript) |
+| Desenvolvimento | O projeto utilizará tecnologias Front-End modernas (HTML e Tailwindcss) |
 | Gestão | A documentação seguirá práticas acadêmicas e de gestão de projetos|
 | Ferramentas | Serão utilizadas ferramentas gratuitas ou acessíveis |
 | Infraestrutura | Plataformas gratuitas serão utilizadas para a realização total do projeto|
